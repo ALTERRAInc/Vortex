@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "1.0.3",
-  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.0.3/app-release.apk",
-  "notes": "Поддержка HWID для строгих панелей и загрузка подписки через туннель."
+  "versionCode": 104,
+  "versionName": "1.0.4",
+  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.0.4/app-release.apk",
+  "notes": "Понятные сообщения панелей о лимите устройств и автоподмена домена подписки."
 }
