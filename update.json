@@ -1,6 +1,6 @@
 {
-  "versionCode": 102,
-  "versionName": "1.0.2",
-  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.0.2/app-release.apk",
-  "notes": "Понятные ошибки при добавлении подписки и защита от серверов-заглушек."
+  "versionCode": 103,
+  "versionName": "1.0.3",
+  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.0.3/app-release.apk",
+  "notes": "Поддержка HWID для строгих панелей и загрузка подписки через туннель."
 }
