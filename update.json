@@ -1,6 +1,6 @@
 {
-  "versionCode": 111,
-  "versionName": "1.1.1",
-  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.1/app-release.apk",
-  "notes": "Порядок уведомлений, точные инструкции по разрешениям и обновлённый баннер."
+  "versionCode": 112,
+  "versionName": "1.1.2",
+  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.2/app-release.apk",
+  "notes": "Убрано дублирующее уведомление, нижний лист разрешений в стиле TikTok You."
 }
