@@ -1,6 +1,6 @@
 {
-  "versionCode": 114,
-  "versionName": "1.1.4",
-  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.4/app-release.apk",
-  "notes": "Строгие панели больше не отдают пустой список: перебор форматов до рабочего ответа."
+  "versionCode": 115,
+  "versionName": "1.1.5",
+  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.5/app-release.apk",
+  "notes": "Подробные логи загрузки подписки: каждый запрос, код ответа и результат разбора."
 }
