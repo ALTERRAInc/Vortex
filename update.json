@@ -1,6 +1,6 @@
 {
-  "versionCode": 115,
-  "versionName": "1.1.5",
-  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.5/app-release.apk",
-  "notes": "Подробные логи загрузки подписки: каждый запрос, код ответа и результат разбора."
+  "versionCode": 116,
+  "versionName": "1.1.6",
+  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.6/app-release.apk",
+  "notes": "Поддержка формата полных конфигов (ChanVPN и подобные) и исправлен журнал."
 }
