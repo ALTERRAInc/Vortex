@@ -1,6 +1,6 @@
 {
-  "versionCode": 116,
-  "versionName": "1.1.6",
-  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.6/app-release.apk",
-  "notes": "Поддержка формата полных конфигов (ChanVPN и подобные) и исправлен журнал."
+  "versionCode": 117,
+  "versionName": "1.1.7",
+  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.7/app-release.apk",
+  "notes": "Повторные подключения при неудаче и точная диагностика разрешения VPN."
 }
