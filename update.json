@@ -1,6 +1,6 @@
 {
-  "versionCode": 117,
-  "versionName": "1.1.7",
-  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.7/app-release.apk",
-  "notes": "Повторные подключения при неудаче и точная диагностика разрешения VPN."
+  "versionCode": 118,
+  "versionName": "1.1.8",
+  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.8/app-release.apk",
+  "notes": "Первый запуск стал короче: вставьте ссылку и подключитесь одной кнопкой."
 }
