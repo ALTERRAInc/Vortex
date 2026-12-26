@@ -1,6 +1,6 @@
 {
-  "versionCode": 118,
-  "versionName": "1.1.8",
-  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.8/app-release.apk",
-  "notes": "Первый запуск стал короче: вставьте ссылку и подключитесь одной кнопкой."
+  "versionCode": 119,
+  "versionName": "1.1.9",
+  "url": "https://github.com/ALTERRAInc/Vortex/releases/download/v1.1.9/app-release.apk",
+  "notes": "Короче первый запуск, обновление ставится в фоне, исправлена маршрутизация «Без VPN»."
 }
